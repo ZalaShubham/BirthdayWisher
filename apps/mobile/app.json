@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "BirthdayWisher",
+    "slug": "birthdaywisher",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android"],
+    "android": {
+      "package": "com.birthdaywisher.app",
+      "permissions": ["READ_CONTACTS", "POST_NOTIFICATIONS"]
+    }
+  }
+}
